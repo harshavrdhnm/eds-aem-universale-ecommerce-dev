@@ -180,7 +180,7 @@
       },
       {
         "component": "aem-content",
-        "name": "image dam",
+        "name": "image-dam",
         "label": "Image from dam"
       }
     ]
