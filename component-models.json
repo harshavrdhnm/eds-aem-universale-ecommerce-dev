@@ -177,6 +177,11 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      },
+      {
+        "component": "aem-content",
+        "name": "image dam",
+        "label": "Image from dam"
       }
     ]
   },
